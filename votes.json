@@ -1,0 +1,15 @@
+{
+  "options": {
+    "option1": 2,
+    "option2": 0,
+    "option3": 1,
+    "option4": 1
+  },
+  "labels": {
+    "option1": "小魏",
+    "option2": "小杨",
+    "option3": "小严",
+    "option4": "小何"
+  },
+  "totalVotes": 4
+}

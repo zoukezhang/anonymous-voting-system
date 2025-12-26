@@ -1,0 +1,14 @@
+version: '3'
+
+services:
+  anonymous-voting-system:
+    build: .
+    container_name: anonymous-voting-system
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./votes.json:/app/votes.json
+      - ./voted_ips.json:/app/voted_ips.json
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
